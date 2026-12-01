@@ -1,8 +1,8 @@
 # Çalğima
 
-YouTube’da video körayotganingizda yonidagi tavsiya rasmlari eʼtiboringizni tortmasligi uçun biroz xira körinadi. Video sarlavhasi, kanal nomi va video davomiyligi aniq körinadi.
+YouTube’da video muqovalari boş sahifada, kanal sahifalarida, qidiruv natijalarida, pleylistlarda va Shorts bölimida xira körinadi. Kanal banneri va profil rasmi, video sarlavhasi hamda davomiyligi aniq körinadi.
 
-Rasm ustiga siçqonçani olib borsangiz ham, u xiraligiça qoladi. Rasmni bir marta bossangiz, u tiniqlaşadi. Yana bossangiz, video oçiladi. Videoni darhol oçiş uçun sarlavhasini bosing.
+Siçqonçani rasm ustiga olib boriş videoni öynatmaydi. Muqova yoki sarlavhani bossangiz, video darhol oçiladi va tiniq körinadi.
 
 ## Chrome’ga örnatiş
 
@@ -17,9 +17,8 @@ Agar repozitoriyni Git orqali yuklab olgan bölsangiz, uçinçi qadamda **chalgi
 
 Chrome’ning kengaytmalar menyusidan **Çalğima**ni oçing. Özgarişlar oçiq turgan videolarga ham darhol qöllanadi.
 
-- **Tavsiya rasmlarini xiralaştiriş** orqali xiralaştirişni yoqing yoki öçiring.
+- **Video muqovalarini xiralaştiriş** orqali xiralaştirişni yoqing yoki öçiring.
 - **Xiralik darajasi** 2 dan 24 pikselgaça sozlanadi. Boşlanğiç qiymat 8 piksel.
-- **Bosganda tiniqlaştiriş** yoqilganida rasmni birinçi marta bosiş uni tiniqlaştiradi. Bu sozlamani öçirsangiz, rasmni bosiş videoni darhol oçadi.
 
 Kengaytma kompyuterdagi YouTube’da işlaydi. Sozlamalar brauzeringizda saqlanadi.
 
@@ -29,6 +28,6 @@ Arxivdan örnatgan bölsangiz, avval tanlagan papkangizga mos fayllarni köçiri
 
 ## Texnik maʼlumot
 
-Kengaytma Manifest V3 asosida işlaydi. CSS filtri faqat tavsiyalardagi rasmlarga qöllanadi. YouTube keyinroq yuklagan rasmlar ham avtomatik xiralaşadi. Havolani siçqonçaning örta tugmasi yoki Ctrl (Mac’da ⌘) bilan bosib, yangi varaqda oçiş mumkin.
+Kengaytma Manifest V3 asosida işlaydi. CSS filtri video muqovalariga qöllanadi. YouTube keyinroq yuklagan rasmlar ham avtomatik xiralaşadi. Havolani siçqonçaning örta tugmasi yoki Ctrl (Mac’da ⌘) bilan bosib, yangi varaqda oçiş mumkin.
 
 Kengaytmani işga tuşiriş uçun fayllarni yiğiş yoki qöşimça kutubxona örnatiş şart emas. Kengaytma taşqi serverlarga sörov yubormaydi.

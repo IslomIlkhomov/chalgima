@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Çalğima",
-  "version": "1.2.1",
-  "description": "YouTube’da video körayotganda yonidagi tavsiya rasmlarini xiralaştiradi. Rasmni tiniq köriş uçun uni bosing.",
+  "version": "1.3.0",
+  "description": "YouTube’da videolarning muqova rasmlarini xiralaştiradi. Özingiz oçgan video tiniq körinadi.",
   "permissions": ["storage"],
   "icons": {
     "16": "icons/16.png",

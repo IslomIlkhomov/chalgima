@@ -31,6 +31,5 @@ input[type="checkbox"]::before {
 }
 input[type="checkbox"]:checked { background: var(--accent); border-color: var(--accent); }
 input[type="checkbox"]:checked::before { transform: translateX(14px); background: var(--paper); }
-input[type="range"] { width: 100%; margin: 9px 0 18px; accent-color: var(--accent); }
+input[type="range"] { width: 100%; margin: 9px 0 0; accent-color: var(--accent); }
 output { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--muted); }
-p { margin: 7px 0 0; color: var(--muted); font-size: 12px; }

@@ -1,15 +1,38 @@
-/* The link encloses the artwork and duration. Filter only the image pixels. */
-html[data-quiet-youtube] ytd-watch-flexy #related
-  :is(a.ytLockupViewModelContentImage, a#thumbnail):not([data-quiet-revealed]) {
-  overflow: clip;
+/* Only the opened playback surface can show clear moving pictures. */
+html[data-chalgima-player="watch"] :is(ytd-watch-flexy, ytd-watch-grid) #movie_player,
+html[data-chalgima-player="shorts"] ytd-shorts #shorts-player,
+html[data-chalgima-player="shorts"] ytd-reel-video-renderer[is-active] .html5-video-player,
+html[data-chalgima-player="embed"] #movie_player,
+html[data-chalgima-mini] ytd-miniplayer #movie_player {
+  --chalgima-playback-filter: none;
+}
 
-  :is(img, video) {
+html:not([data-chalgima-disabled]) {
+  /* Asset paths also cover notifications and playlists outside the usual card layouts. */
+  :is(
+    img[src*=".ytimg.com/vi"], img[src*=".ytimg.com/an_webp/"], img[src*="img.youtube.com/vi"],
+    img[srcset*=".ytimg.com/vi"],
+    :is(a[href^="/watch?"], a[href^="/shorts/"], a[href^="/live/"], a[href^="/playlist?"])
+      .ytThumbnailViewModelImage img,
+    :is(a#thumbnail, a.ytLockupViewModelContentImage, a.shortsLockupViewModelHostEndpoint):is(
+      [href^="/watch?"], [href^="/shorts/"], [href^="/live/"], [href^="/playlist?"]
+    ) img,
+    .ytp-videowall-still-image, .ytp-modern-videowall-still-image,
+    .ytp-autonav-endscreen-upnext-thumbnail, .ytp-suggestion-image,
+    :is(.ytp-ce-video, .ytp-ce-playlist) .ytp-ce-covering-image,
+    [style*="background-image"][style*=".ytimg.com/vi"]:not(.ytp-cued-thumbnail-overlay-image)
+  ) {
     filter: blur(var(--quiet-youtube-strength, 8px)) !important;
     clip-path: inset(0);
   }
 
-  /* Keep the still image in place when YouTube adds its animated hover layer. */
-  :is(animated-thumbnail-overlay-view-model, ytd-moving-thumbnail-renderer) {
+  video, .ytp-cued-thumbnail-overlay-image {
+    filter: var(--chalgima-playback-filter, blur(var(--quiet-youtube-strength, 8px))) !important;
+  }
+
+  /* Detached hover players otherwise cover the card and intercept its click. */
+  :is(ytd-video-preview, ytd-moving-thumbnail-renderer, animated-thumbnail-overlay-view-model) {
     visibility: hidden !important;
+    pointer-events: none !important;
   }
 }
