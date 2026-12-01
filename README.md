@@ -4,6 +4,8 @@ YouTube’da video muqovalari boş sahifada, kanal sahifalarida, qidiruv natijal
 
 Siçqonçani rasm ustiga olib boriş videoni öynatmaydi. Muqova yoki sarlavhani bossangiz, video darhol oçiladi va tiniq körinadi.
 
+![Azim Pulat kanalida video muqovalari xira, sarlavhalar va profil rasmi esa aniq körinadi.](docs/images/kanal.png)
+
 ## Chrome’ga örnatiş
 
 1. [Sönggi versiya](https://github.com/IslomIlkhomov/chalgima/releases/latest) sahifasidan **chalgima.zip** faylini yuklab oling va arxivdan çiqaring.
@@ -19,6 +21,8 @@ Chrome’ning kengaytmalar menyusidan **Çalğima**ni oçing. Özgarişlar oçiq
 
 - **Video muqovalarini xiralaştiriş** orqali xiralaştirişni yoqing yoki öçiring.
 - **Xiralik darajasi** 2 dan 24 pikselgaça sozlanadi. Boşlanğiç qiymat 8 piksel.
+
+<img src="docs/images/sozlamalar.png" width="290" alt="Çalğima sozlamalari. Video muqovalarini xiralaştiriş yoqilgan, xiralik darajasi 8 piksel.">
 
 Kengaytma kompyuterdagi YouTube’da işlaydi. Sozlamalar brauzeringizda saqlanadi.
 
