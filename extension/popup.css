@@ -1,0 +1,36 @@
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#faf9f6, #191e1e);
+  --ink: light-dark(#192f30, #edf2ed);
+  --muted: light-dark(#536561, #aebdb8);
+  --line: light-dark(#d4dcd6, #3b4744);
+  --accent: light-dark(#27645e, #8ed1bd);
+  font: 14px/1.45 "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box; }
+body { width: 290px; margin: 0; padding: 20px; }
+header, .setting { display: flex; align-items: center; }
+header { gap: 10px; padding-bottom: 17px; border-bottom: 1px solid var(--line); }
+h1 { margin: 0; font-size: 20px; letter-spacing: -0.65px; font-weight: 650; }
+.setting { justify-content: space-between; gap: 14px; font-weight: 550; }
+main > .setting { margin: 17px 0; }
+fieldset { min-width: 0; margin: 0; border: 0; padding: 15px 0 0; border-top: 1px solid var(--line); }
+fieldset:disabled { opacity: 0.5; }
+input, label[for], label.setting { cursor: pointer; }
+input:disabled { cursor: default; }
+input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+input[type="checkbox"] {
+  appearance: none; width: 34px; height: 20px; border-radius: 20px; margin: 0;
+  padding: 2px; border: 1px solid var(--muted); background: transparent;
+}
+input[type="checkbox"]::before {
+  content: ""; display: block; width: 14px; height: 14px;
+  border-radius: 50%; background: var(--muted);
+}
+input[type="checkbox"]:checked { background: var(--accent); border-color: var(--accent); }
+input[type="checkbox"]:checked::before { transform: translateX(14px); background: var(--paper); }
+input[type="range"] { width: 100%; margin: 9px 0 18px; accent-color: var(--accent); }
+output { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--muted); }
+p { margin: 7px 0 0; color: var(--muted); font-size: 12px; }
