@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Sakina",
-  "version": "1.1.0",
-  "description": "YouTube’da video ko‘rayotganda yonidagi tavsiya rasmlarini xiralashtiradi. Rasmni tiniq ko‘rish uchun uni bosing.",
+  "name": "Çalğima",
+  "version": "1.2.0",
+  "description": "YouTube’da video körayotganda yonidagi tavsiya rasmlarini xiralaştiradi. Rasmni tiniq köriş uçun uni bosing.",
   "permissions": ["storage"],
   "icons": {
     "16": "icons/16.png",
@@ -11,7 +11,7 @@
     "128": "icons/128.png"
   },
   "action": {
-    "default_title": "Sakina",
+    "default_title": "Çalğima",
     "default_popup": "popup.html"
   },
   "content_scripts": [{

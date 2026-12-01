@@ -9,8 +9,8 @@ function updateLabels() {
   options.disabled = !enabled.checked;
   amount.value = strength.value + ' px';
   hint.textContent = reveal.checked
-    ? 'Bir marta bossangiz, rasm tiniqlashadi. Yana bossangiz, video ochiladi. Sarlavhani bossangiz, video darhol ochiladi.'
-    : 'Rasmni yoki sarlavhani bossangiz, video darhol ochiladi.';
+    ? 'Bir marta bossangiz, rasm tiniqlaşadi. Yana bossangiz, video oçiladi. Sarlavhani bossangiz, video darhol oçiladi.'
+    : 'Rasmni yoki sarlavhani bossangiz, video darhol oçiladi.';
 }
 
 async function initialize() {
