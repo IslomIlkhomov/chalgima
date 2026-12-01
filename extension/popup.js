@@ -9,8 +9,8 @@ function updateLabels() {
   options.disabled = !enabled.checked;
   amount.value = strength.value + ' px';
   hint.textContent = reveal.checked
-    ? 'Click an image once to peek, again to watch. Titles open videos directly.'
-    : 'Click a thumbnail or title to open the video directly.';
+    ? 'Bir marta bossangiz, rasm tiniqlashadi. Yana bossangiz, video ochiladi. Sarlavhani bossangiz, video darhol ochiladi.'
+    : 'Rasmni yoki sarlavhani bossangiz, video darhol ochiladi.';
 }
 
 async function initialize() {
