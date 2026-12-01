@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Çalğima",
+  "version": "1.2.1",
+  "description": "YouTube’da video körayotganda yonidagi tavsiya rasmlarini xiralaştiradi. Rasmni tiniq köriş uçun uni bosing.",
+  "permissions": ["storage"],
+  "icons": {
+    "16": "extension/icons/16.png",
+    "32": "extension/icons/32.png",
+    "48": "extension/icons/48.png",
+    "128": "extension/icons/128.png"
+  },
+  "action": {
+    "default_title": "Çalğima",
+    "default_popup": "extension/popup.html"
+  },
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*"],
+    "css": ["extension/thumbnails.css"],
+    "js": ["extension/settings.js", "extension/thumbnails.js"],
+    "run_at": "document_start"
+  }]
+}
