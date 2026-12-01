@@ -6,7 +6,7 @@ Rasm ustiga siçqonçani olib borsangiz ham, u xiraligiça qoladi. Rasmni bir ma
 
 ## Chrome’ga örnatiş
 
-1. [Sönggi versiya](https://github.com/IslomIlkhomov/quiet-youtube-thumbnails/releases/latest) sahifasidan **chalgima.zip** faylini yuklab oling va arxivdan çiqaring.
+1. [Sönggi versiya](https://github.com/IslomIlkhomov/chalgima/releases/latest) sahifasidan **chalgima.zip** faylini yuklab oling va arxivdan çiqaring.
 2. Chrome manzil satriga `chrome://extensions` deb yozing va Enter tugmasini bosing.
 3. Dasturçi rejimini yoqing (**Developer mode**). **Load unpacked** tugmasini bosib, içida `manifest.json` fayli bor **extension** papkasini tanlang.
 4. YouTube sahifasini yangilang. Chrome kengaytmani şu papkadan yuklaydi, şuning uçun papkani öz joyida saqlang.
