@@ -4,7 +4,7 @@ YouTube’da video muqovalari boş sahifada, kanal sahifalarida, qidiruv natijal
 
 Siçqonçani rasm ustiga olib boriş videoni öynatmaydi. Muqova yoki sarlavhani bossangiz, video darhol oçiladi va tiniq körinadi.
 
-![Azim Pulat kanalida video muqovalari xira, sarlavhalar va profil rasmi esa aniq körinadi.](docs/images/kanal.png)
+![«Mehmed: Fetihler Sultanı» seriali kanalida uçta video muqovasi xira körinadi. Kanal banneri, profil rasmi, video sarlavhalari va davomiyligi aniq körinadi.](docs/images/kanal.png)
 
 ## Chrome’ga örnatiş
 
