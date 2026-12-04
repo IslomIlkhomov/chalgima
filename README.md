@@ -8,6 +8,10 @@ Siçqonçani rasm ustiga olib boriş videoni öynatmaydi. Muqova yoki sarlavhani
 
 ## Chrome’ga örnatiş
 
+[Chrome’ga qöşiş](https://chromewebstore.google.com/detail/%C3%A7al%C4%9Fima/hkaogommgemcagibbianlcaabdfncgoi) tugmasi orqali Çalğima’ni Chrome Web Store’dan örnating.
+
+### ZIP fayldan qölda örnatiş
+
 1. [Sönggi versiya](https://github.com/IslomIlkhomov/chalgima/releases/latest) sahifasidan **chalgima.zip** faylini yuklab oling va arxivdan çiqaring.
 2. Chrome manzil satriga `chrome://extensions` deb yozing va Enter tugmasini bosing.
 3. Dasturçi rejimini yoqing (**Developer mode**). **Load unpacked** tugmasini bosib, arxivdan çiqqan papkani tanlang. Uning içida `manifest.json` fayli bor.
